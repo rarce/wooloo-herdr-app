@@ -1,4 +1,4 @@
-# herdr-app-customize
+# wooloo-herdr-app
 
 Personalizaciones para la app de escritorio de Herdr. El layout `custom` añade un explorador de archivos, un editor integrado, paneles de cambios y GitHub, métricas del equipo y cuotas de Claude Code y Codex. [Herdr](https://herdr.dev)
 
